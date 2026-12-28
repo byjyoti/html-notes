@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Form</title>
+</head>
+<body>
+  <h1>Form</h1>
+
+  <form>
+    <!-- 2) select -->
+    <label for="program">Select your program: </label>
+    <select name="program" id="program">
+      <option value="">Program</option>
+      <option value="CSIT">CSIT</option>
+      <option value="BBS">BBS</option>
+      <option value="BCA">BCA</option>
+    </select>
+    <br><br>
+
+    <!-- 3) textarea -->
+    <label for="profile">Enter your profile: </label><br>
+    <textarea name="profile" id="profile" cols="40" rows="5"></textarea>
+    <br><br>
+
+    <!-- 4) radio -->
+    <p>Select Gender:</p>
+    <input type="radio" name="Gender" id="Male" value="M">
+    <label for="Male">Male</label>
+
+    <input type="radio" name="Gender" id="Female" value="F">
+    <label for="Female">Female</label>
+
+    <input type="radio" name="Gender" id="Other" value="O">
+    <label for="Other">Other</label>
+    <br><br>
+
+    <!-- 5) checkbox -->
+    <p>Select hobby:</p>
+    <input type="checkbox" name="Hobby" id="Singing" value="S">
+    <label for="Singing">Singing</label>
+
+    <input type="checkbox" name="Hobby" id="Swimming" value="SW">
+    <label for="Swimming">Swimming</label>
+
+    <input type="checkbox" name="Hobby" id="Football" value="F">
+    <label for="Football">Football</label>
+
+    <input type="checkbox" name="Hobby" id="Cricket" value="C">
+    <label for="Cricket">Cricket</label>
+    <br><br>
+
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>
